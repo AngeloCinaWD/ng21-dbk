@@ -9,3 +9,5 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 ## [thksTo](https://www.youtube.com/@deborah_kurata)
 
 ## [Angular Signals: What? Why? and How?](https://www.youtube.com/watch?v=oqYQG7QMdzw)
+
+## [How Angular Signals and RxJS Work Together](https://www.youtube.com/watch?v=5SD995zKvbk)
